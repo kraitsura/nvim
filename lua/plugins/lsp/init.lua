@@ -339,7 +339,7 @@ return {
   -- Mason tool installer
   {
     "WhoIsSethDaniel/mason-tool-installer.nvim",
-    cmd = { "MasonToolsInstall", "MasonToolsUpdate" },
+    event = "VeryLazy",
     dependencies = "mason.nvim",
     opts = {
       ensure_installed = {
